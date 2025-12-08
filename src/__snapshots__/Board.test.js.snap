@@ -1,0 +1,68 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`should render same board everytime 1`] = `
+<DocumentFragment>
+  <div>
+    <table>
+      <tbody>
+        <tr>
+          <td
+            class="Cell Cell-lit"
+          />
+          <td
+            class="Cell "
+          />
+          <td
+            class="Cell Cell-lit"
+          />
+          <td
+            class="Cell Cell-lit"
+          />
+        </tr>
+        <tr>
+          <td
+            class="Cell "
+          />
+          <td
+            class="Cell "
+          />
+          <td
+            class="Cell Cell-lit"
+          />
+          <td
+            class="Cell "
+          />
+        </tr>
+        <tr>
+          <td
+            class="Cell Cell-lit"
+          />
+          <td
+            class="Cell Cell-lit"
+          />
+          <td
+            class="Cell Cell-lit"
+          />
+          <td
+            class="Cell "
+          />
+        </tr>
+        <tr>
+          <td
+            class="Cell "
+          />
+          <td
+            class="Cell "
+          />
+          <td
+            class="Cell "
+          />
+          <td
+            class="Cell Cell-lit"
+          />
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</DocumentFragment>
+`;

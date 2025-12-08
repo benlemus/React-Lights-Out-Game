@@ -7,7 +7,10 @@ import "./App.css";
 function App() {
   return (
     <div className="App">
-      <Board />
+      <h1>Lights Out!</h1>
+      <div className="board-container">
+        <Board />
+      </div>
     </div>
   );
 }
